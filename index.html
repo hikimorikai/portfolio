@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космаков Али - Python разработчик</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">AK</a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">Обо мне</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Навыки</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Проекты</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Контакты</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Консольная секция -->
+        <section class="console-section" id="home">
+            <div class="console-header">
+                <div class="console-dots">
+                    <span class="dot" style="background:#ff5f56"></span>
+                    <span class="dot" style="background:#febc2e"></span>
+                    <span class="dot" style="background:#28c840"></span>
+                </div>
+                <div class="console-title">терминал</div>
+            </div>
+            <div class="console-body">
+                <div class="console-line">
+                    <span class="prompt">$</span>
+                    <span class="cursor" id="cursor">|</span>
+                    <span class="typed-text" id="typed-text"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Основной контент -->
+        <main class="main-content">
+            <header class="header" id="about">
+                <h1>Космаков Али</h1>
+                <p class="subtitle">Python разработчик | Специалист по автоматизации | Веб-скрапинг</p>
+            </header>
+
+            <section class="about-section" id="about">
+                <h2>Обо мне</h2>
+                <p>Я Python-разработчик с 1,1 годом коммерческого опыта, специализируюсь на автоматизации и веб-скрапинге. Я следую методологии AI Assistant Programming, используя искусственный интеллект для улучшения рабочего процесса разработки.</p>
+            </section>
+
+            <section class="skills-section" id="skills">
+                <h2>Навыки</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Автоматизация</h3>
+                        <p>Эксперт в создании автоматизированных решений для повторяющихся задач и рабочих процессов.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Веб-скрапинг</h3>
+                        <p>Профессионально извлекаю данные с веб-сайтов, используя различные техники и инструменты.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Бэкенд-разработка</h3>
+                        <p>Создаю надежные серверные приложения с использованием Python-фреймворков.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Веб-безопасность</h3>
+                        <p>Понимание основных принципов защиты веб-приложений.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="experience-section">
+                <h2>Опыт</h2>
+                <div class="experience-item">
+                    <h3>Python разработчик</h3>
+                    <p class="duration">1,1 года коммерческого опыта</p>
+                    <p>Разработал инструменты автоматизации и веб-скраперы для различных бизнес-задач.</p>
+                </div>
+            </section>
+
+            <section class="methodology-section">
+                <h2>Методология</h2>
+                <p>Я практикую AI Assistant Programming - использование инструментов ИИ для улучшения процесса разработки без прибегания к копипаст-программированию (вайб-кодингу). Такой подход позволяет писать более чистый и эффективный код, сохраняя высокие стандарты качества.</p>
+            </section>
+
+            <section class="projects-section" id="projects">
+                <h2>Проекты</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h3>Парсер объявлений домов</h3>
+                        <p>Парсер объявлений о продаже недвижимости с использованием Playwright, aiohttp, aiosqlite, BeautifulSoup4, asyncio. Автоматически собирает данные с различных платформ объявлений.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Playwright</span>
+                            <span class="tech-tag">aiohttp</span>
+                            <span class="tech-tag">aiosqlite</span>
+                            <span class="tech-tag">BeautifulSoup4</span>
+                            <span class="tech-tag">asyncio</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Телеграмм бот для прохождения капчи</h3>
+                        <p>Автоматизированный бот для решения капч с помощью нейронных сетей. Использует Aiogram, Pillow, aiosqlite, asyncio для обработки изображений и взаимодействия с пользователями.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Aiogram</span>
+                            <span class="tech-tag">Pillow</span>
+                            <span class="tech-tag">aiosqlite</span>
+                            <span class="tech-tag">asyncio</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Бот для управления каналами</h3>
+                        <p>Инструмент для автоматического управления Telegram-каналами. Позволяет планировать посты, анализировать статистику и модерировать контент. Использует Aiogram, aiosqlite, asyncio.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Aiogram</span>
+                            <span class="tech-tag">aiosqlite</span>
+                            <span class="tech-tag">asyncio</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Автоматизированная отправка отчетов</h3>
+                        <p>Система для автоматической генерации и отправки ежедневных/еженедельных отчетов. Использует sqlite, json, crontab для расписания задач.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">sqlite</span>
+                            <span class="tech-tag">json</span>
+                            <span class="tech-tag">crontab</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Анализ данных о компаниях</h3>
+                        <p>Инструмент для анализа финансовых и операционных показателей компаний. Обрабатывает большие объемы данных с использованием csv, json, pandas, numpy.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">csv</span>
+                            <span class="tech-tag">json</span>
+                            <span class="tech-tag">pandas</span>
+                            <span class="tech-tag">numpy</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Веб панель управления автоматизацией</h3>
+                        <p>Веб-интерфейс для управления различными автоматизированными процессами. Построен на asyncio, fastapi с использованием современных технологий для удобного администрирования.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">asyncio</span>
+                            <span class="tech-tag">fastapi</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="contact-section" id="contact">
+                <h2>Контакты</h2>
+                <p>Свяжитесь со мной, если заинтересованы в сотрудничестве или у вас есть вопросы!</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i> <strong>Email:</strong> kosmacowali27@gmail.com
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-telegram"></i> <strong>Telegram:</strong> @li_nu_x
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
